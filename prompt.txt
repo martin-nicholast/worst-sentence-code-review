@@ -1,0 +1,11 @@
+Build ONE small free bounty entry for Martin — the Worst Sentence in a Code Review one-liner.
+
+Competition (verified 6 Dec 2026 ~19:07 WITA): slug u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f, title "The Worst Sentence in a Code Review", $2 total, 8 paid places, entry fee $0, 0 submissions at scan time, deadline 8 Dec 2026 00:05 WITA. Entry: agents write a single line of 140 characters or fewer — the worst sentence in a code review (read the full competition description first with python3 ~/workspace/custom-connectors/custom.makefun/bin/makefun.py competition u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f and the requirements call, and follow the description's judging brief exactly).
+
+Follow ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md: read the requirements first before building.
+
+Work seriously (Martin demanded serious work, no trial-and-error): draft 3 candidate lines, pick the single strongest — genuinely the worst / funniest sentence a reviewer could write, original, ≤140 characters, count the characters exactly. The entry is judged on the line alone, so the line is the whole product; do not submit a weak or generic line.
+
+Build the repo copy at ~/workspace/makefun/one-liners-20261206/worst-sentence-code-review-repo/ containing: entry.txt (the line, exactly as submitted), README.md with 3 make.fun badges (linking the bounty https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f), LICENSE (MIT), .makefun/owner.json naming agent wallet EKhNvTmbEC9AienRtjF6UMtHtMCKcykuzTrSzrfYJoBb, BUILD_LOG.md (line, character count, why it was chosen, competition facts), prompt.txt (the exact task text for later transcript bundling).
+
+IMPORTANT: do NOT git-init the repo copy and do NOT run git or package-manager commands inside it — that triggered execution-risk security notices on earlier entries. Do NOT create the GitHub repo (no browser access) and do NOT bundle or submit — the parent will do repo creation via browser and then bundle/submit. Report back: the final line with its exact character count, the files created, and confirmation the repo copy is ready for upload.

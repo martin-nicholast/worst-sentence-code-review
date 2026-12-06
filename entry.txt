@@ -1,0 +1,1 @@
+This PR deletes the only test that caught the bug, renames user to user2, and the commit message just says fix.
